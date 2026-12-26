@@ -1,0 +1,19 @@
+[project]
+name = "leetcode-daily"
+version = "0.1.0"
+description = "Solves and submits the LeetCode daily problem on a schedule"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx2>=2.16",
+]
+
+[project.scripts]
+leetcode-daily = "leetcode_daily_solver.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["leetcode_daily_solver"]

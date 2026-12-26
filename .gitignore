@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+build/
+*.egg-info/
+
+# Credentials and daily state live in ~/Library/Application Support/leetcode-daily.
+# This is a backstop in case a copy ever lands in this folder.
+credentials.json
+.env
+*.last_attempt.txt
